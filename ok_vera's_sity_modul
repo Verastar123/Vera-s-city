@@ -1,0 +1,80 @@
+from turtle import *
+speed(0)
+
+    
+def ok_house(okk,x,y,ok,kkokk):
+    
+    pensize(12)
+    color(okk)
+    ok_move(x,y)
+    begin_fill()
+    for i in range(2):
+        left(90)
+        forward(ok)
+        left(90)
+        forward(80)
+    end_fill()
+    color('steelblue')
+    for i in range(kkokk):
+        y+=40
+        ok_move(x-20,y)
+        for i in range(4):
+            left(90)
+            forward(10)
+        ok_move(x-60,y)
+        for i in range(4):
+            left(90)
+            forward(10)
+   
+def ok_move(x,y):
+    penup()
+    goto(x,y)
+    pendown()
+ok_move(-260,250)
+color('lightskyblue')
+begin_fill()
+for i in range(4):
+    
+    forward(520)
+    right(90)
+end_fill()
+ok_move(-260,100)
+color('forestgreen')
+begin_fill()
+for i in range(4):
+    forward(520)
+    right(90)
+end_fill()
+def sun():
+   
+    ok_move(-200,200)
+    color('gold')
+    begin_fill()
+    circle(30)
+    end_fill()
+def ok_road():
+    color('gray')
+    okkokokokokok = -170
+    
+    
+    ok_move(-270,20)
+   
+    begin_fill()
+    forward(700)
+    right(90)
+    forward(150)  
+    right(90)
+    forward(700)
+    end_fill()
+    goto(okkokokokokok,-50)
+    color('white')
+    for i in range(4):
+        begin_fill()
+        for i in range(2):
+            right(90)
+            forward(20)
+            right(90)
+            forward(100)
+        end_fill()
+        ok_move(okkokokokokok,-50)
+        okkokokokokok += 140
