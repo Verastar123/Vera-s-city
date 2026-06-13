@@ -1,0 +1,10 @@
+from ok_city import*
+from turtle import*
+ok_house('bisque',10,60,140,3)
+sun()
+ok_house('saddlebrown',-70,50,100,2)
+ok_house('darkorange',80,50,130,3)
+ok_house('tomato',170,60,140,3)
+ok_house('chocolate',240,50,105,2)
+ok_road()
+exitonclick()
